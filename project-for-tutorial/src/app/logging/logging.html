@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logging</title>
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo">
+            <h1>Auditer Agent</h1>
+        </div>
+        
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">User name</label>
+                <input type="text" id="username" name="username" required>
+                <div class="error-message" id="emailError">Please add user name here.</div>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+                <div class="error-message" id="passwordError">Password missing</div>
+            </div>
+            
+            <div class="remember-forgot">
+                <label>
+                    <input type="checkbox" name="remember">
+                    Remeber me
+                </label>
+                <a href="#">Forgot your password？</a>
+            </div>
+            
+            <button type="submit" class="login-button">Log in</button>
+        </form>
+        
+        
+        <div class="signup-link">
+            Haven't got an account？<a href="#">Sign up</a>
+        </div>
+    </div>
+
+   
+</body>
+</html>
